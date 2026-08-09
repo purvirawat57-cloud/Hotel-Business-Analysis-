@@ -1,2 +1,2 @@
-stramlit 
-pandas 
+stramlit ==1.48.1
+pandas ==2.3.1
